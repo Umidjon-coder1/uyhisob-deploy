@@ -1,0 +1,13 @@
+{
+  "name": "uyhisob-deploy",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node --watch server/server.js",
+    "test": "node --test server/*.test.js",
+    "build": "npm run build --prefix client"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
