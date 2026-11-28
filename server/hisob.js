@@ -6,7 +6,7 @@ function balans(amallar) {
     if (a.turi === "daromad") daromad += a.summa;
     else xarajat += a.summa;
   }
-  return { daromad, xarajat, qoldiq: daromad - xarajat };
+  return { daromad, xarajat, qoldiq: daromad + xarajat };
 }
 
 function kategoriyaBoyicha(amallar) {
