@@ -22,7 +22,7 @@ function App() {
 
   return (
     <div className="app">
-      <h1>UyHisob – noyabr hisoboti</h1>
+      <h1>UyHisob – noyabr oyi hisoboti</h1>
       <div className="kartalar">
         <div className="karta yashil">Daromad<b>{som(hisobot.daromad)}</b></div>
         <div className="karta qizil">Xarajat<b>{som(hisobot.xarajat)}</b></div>
