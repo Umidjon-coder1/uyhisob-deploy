@@ -1,4 +1,7 @@
 // PM2 sozlamalari: production muhitida 2 ta nusxa (cluster)
+const { execSync } = require("child_process");
+const versiya = execSync("git rev-parse --short HEAD").toString().trim();
+
 module.exports = {
   apps: [
     {
@@ -10,6 +13,7 @@ module.exports = {
       env_production: {
         NODE_ENV: "production",
         PORT: 5000,
+        APP_VERSION: versiya,
       },
     },
   ],
